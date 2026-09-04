@@ -9,8 +9,8 @@ class Produto:
         print(f"Desconto de {porcentagem}% aplicado em {self.nome}!")
 
 class Livro(Produto):
-    def __init__(self, nome, preco, autor):
-        super().__init__(nome, preco)
+    def __init__(self, nome, desconto, autor):
+        super().__init__(nome, desconto)
         self.autor = autor
 
 class Eletronico(Produto):
